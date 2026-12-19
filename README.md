@@ -4,7 +4,7 @@ Informatics Engineering student focusing on **Robotics & Autonomous Systems** an
 
 ### Tech & Focus
 - **Robotics & Autonomy:** ROS 2 Jazzy, Gazebo Sim, Nav2, `slam_toolbox`, PX4 Autopilot
-- **Embedded & Hardware:** C, C++, ESP32, Arduino, KiCad, Fusion 360
+- **Embedded & Hardware:** C, C++, ESP32, Arduino, KiCad, Fusion 360, AutoCAD
 - **Systems & Tools:** Ubuntu (WSL2), Linux CLI, Git, Python
 - **AI for Robotics (Learning):** OpenCV, perception pipelines, and ML basics
 
