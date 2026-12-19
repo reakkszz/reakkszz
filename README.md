@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Muhammad Adi Pratama Akasela
 
-<!--
-**reakkszz/reakkszz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics Engineering student focusing on **Robotics & Autonomous Systems** and **Embedded / IoT**. Currently building fundamentals in C/C++, Linux, ROS 2 Jazzy, Gazebo, and hardware prototyping.
 
-Here are some ideas to get you started:
+### Tech & Focus
+- **Robotics & Autonomy:** ROS 2 Jazzy, Gazebo Sim, Nav2, `slam_toolbox`, PX4 Autopilot
+- **Embedded & Hardware:** C, C++, ESP32, Arduino, KiCad, Fusion 360
+- **Systems & Tools:** Ubuntu (WSL2), Linux CLI, Git, Python
+- **AI for Robotics (Learning):** OpenCV, perception pipelines, and ML basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Working On
+- **Smart Arm Car** — Ground robot moving toward URDF, Gazebo simulation, and ROS 2 control
+- **LiDAR Mapping Drone** — Custom quadcopter build for autonomous mapping
+- **ESP32 / IoT Prototypes** — Hardware & sensor projects from coursework and competitions
+
+Always open to code reviews, feedback, or collaborating on open-source robotics projects.
