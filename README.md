@@ -9,8 +9,8 @@ Informatics Engineering student focusing on **Robotics & Autonomous Systems** an
 - **AI for Robotics (Learning):** OpenCV, perception pipelines, and ML basics
 
 ### Currently Working On
-- **Smart Arm Car** — Ground robot moving toward URDF, Gazebo simulation, and ROS 2 control
-- **LiDAR Mapping Drone** — Custom quadcopter build for autonomous mapping
-- **ESP32 / IoT Prototypes** — Hardware & sensor projects from coursework and competitions
+- **[Autonomous Smart Arm Car](https://github.com/reakkszz/autonomous-smart-arm-car)** — Mobile manipulator combining ESP32-CAM object detection, local embedded/ROS 2 control, and IoT telemetry (*In Progress*)
+- **LiDAR Mapping Drone** — Custom quadcopter build for autonomous mapping and survey
+- **[GuardAMD-AI-1.0](https://github.com/reakkszz/GuardAMD-AI-1.0)** — IoT & AI hackathon project for Acid Mine Drainage monitoring (*Hackathon Prototype*)
 
 Always open to code reviews, feedback, or collaborating on open-source robotics projects.
